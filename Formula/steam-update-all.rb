@@ -1,15 +1,15 @@
 class SteamUpdateAll < Formula
   desc "Update All button for the Steam client's Downloads page (desktop and Big Picture)"
   homepage "https://github.com/tarus13/steam-update-all"
-  url "https://github.com/tarus13/steam-update-all/releases/download/v1.1/steam-update-all-1.1-linux"
-  version "1.1"
-  sha256 "9eba56351e0b56605ba06b9956f26df7ac4af4cc9a7e93f429a74f380dec3d7a"
+  url "https://github.com/tarus13/steam-update-all/releases/download/v1.2/steam-update-all-1.2-linux"
+  version "1.2"
+  sha256 "9eb8c288764ed92c8aae22a5ad90de52107f5582a36514c3b6e7d61405d0b821"
   license "MIT"
 
   depends_on :linux
 
   def install
-    bin.install "steam-update-all-1.1-linux" => "steam-update-all"
+    bin.install "steam-update-all-1.2-linux" => "steam-update-all"
   end
 
   def caveats
