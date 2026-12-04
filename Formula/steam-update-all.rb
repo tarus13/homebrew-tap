@@ -3,7 +3,7 @@ class SteamUpdateAll < Formula
   homepage "https://github.com/tarus13/steam-update-all"
   url "https://github.com/tarus13/steam-update-all/releases/download/v1.2/steam-update-all-1.2-linux"
   version "1.2"
-  sha256 "9eb8c288764ed92c8aae22a5ad90de52107f5582a36514c3b6e7d61405d0b821"
+  sha256 "3cd0f0b3ebd4c2c6d9c98bd5f6c2c7fda5b7930d8056e6592fab0a6099838893"
   license "MIT"
 
   depends_on :linux
